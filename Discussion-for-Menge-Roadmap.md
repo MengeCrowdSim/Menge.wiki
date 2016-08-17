@@ -4,11 +4,14 @@ Features (currently unprioritized):
 * Unity tie in
     * Live simulation
     * playback of Menge scb files
-* Authoring tool (less error prone than wrangling XML)
+* Authoring tool (less error prone than wrangling XML) (in work)
 * Dynamic populations
     * Sinks and sources to generate and destroy agents
 * Combine hetergeneous models in a single simulation
     * This will allow combining two different pedestrian models and serve as the entry point for multi-modal simulation (e.g., cars and bicycles.)
+* Improved documentation (in work)
+    * Developer docs 
+    * User black-box docs
 * Minor features
     * Improved agent placement on multi-level navigation meshes
     * More pedestrian models (GCF, opensteer, continuum, cellular automata, etc.)
